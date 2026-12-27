@@ -1,0 +1,47 @@
+{
+  "device_name": "Smart Infusion Gateway v2.4 (Class II)",
+  "default_clinical_severity": "CRITICAL",
+  "default_exposure": "HOSPITAL_LAN",
+  "components": {
+    "libcurl": {
+      "clinical_severity": "CATASTROPHIC",
+      "exposure": "WAN_CLOUD",
+      "mitigations": {
+        "CVE-2023-38545": {
+          "state": "NONE",
+          "justification": "Outbound HTTPS client reachable during cloud telemetry sync; requires upgrade."
+        }
+      }
+    },
+    "busybox": {
+      "clinical_severity": "SERIOUS",
+      "exposure": "INTERNAL_BUS",
+      "mitigations": {
+        "CVE-2022-48174": {
+          "state": "NOT_REACHABLE",
+          "justification": "ash awk applet disabled in Yocto BusyBox defconfig; verified via unit test."
+        }
+      }
+    },
+    "mosquitto": {
+      "clinical_severity": "CRITICAL",
+      "exposure": "HOSPITAL_LAN",
+      "mitigations": {
+        "CVE-2023-28366": {
+          "state": "COMPENSATING_CONTROL",
+          "justification": "Broker bound strictly to mTLS-authenticated clinic VLAN with QoS 1 cap."
+        }
+      }
+    },
+    "sqlite": {
+      "clinical_severity": "SERIOUS",
+      "exposure": "INTERNAL_BUS",
+      "mitigations": {
+        "CVE-2023-7104": {
+          "state": "NOT_REACHABLE",
+          "justification": "FTS3 extension is compiled out in production build flags."
+        }
+      }
+    }
+  }
+}

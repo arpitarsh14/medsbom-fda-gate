@@ -1,0 +1,130 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:8217d386-af5f-4baa-a69d-fd0aa609ffd0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-26T17:52:49Z",
+    "component": {
+      "type": "device",
+      "name": "Smart Infusion Gateway v2.4 (Class II)"
+    }
+  },
+  "vulnerabilities": [
+    {
+      "id": "CVE-2023-38545",
+      "source": {
+        "name": "NVD / CISA KEV"
+      },
+      "ratings": [
+        {
+          "score": 9.8,
+          "method": "CVSSv31",
+          "severity": "critical"
+        }
+      ],
+      "description": "SOCKS5 heap buffer overflow in curl/libcurl.",
+      "analysis": {
+        "state": "affected",
+        "detail": "Priority=P0_STOP_SHIP; ClinicalSeverity=CATASTROPHIC; Exposure=WAN_CLOUD; ResidualRisk=10.0; Justification=Outbound HTTPS client reachable during cloud telemetry sync; requires upgrade."
+      },
+      "affects": [
+        {
+          "ref": "libcurl@8.4.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-0727",
+      "source": {
+        "name": "NVD / CISA KEV"
+      },
+      "ratings": [
+        {
+          "score": 5.5,
+          "method": "CVSSv31",
+          "severity": "medium"
+        }
+      ],
+      "description": "PKCS12 null pointer dereference causing denial of service.",
+      "analysis": {
+        "state": "affected",
+        "detail": "Priority=P2_HIGH; ClinicalSeverity=CRITICAL; Exposure=HOSPITAL_LAN; ResidualRisk=5.03; Justification=No documented compensating control."
+      },
+      "affects": [
+        {
+          "ref": "openssl@3.0.12"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2023-28366",
+      "source": {
+        "name": "NVD / CISA KEV"
+      },
+      "ratings": [
+        {
+          "score": 7.5,
+          "method": "CVSSv31",
+          "severity": "high"
+        }
+      ],
+      "description": "Memory leak on QoS 2 packet handling leading to broker exhaustion.",
+      "analysis": {
+        "state": "under_investigation",
+        "detail": "Priority=P3_MONITOR; ClinicalSeverity=CRITICAL; Exposure=HOSPITAL_LAN; ResidualRisk=3.29; Justification=Broker bound strictly to mTLS-authenticated clinic VLAN with QoS 1 cap."
+      },
+      "affects": [
+        {
+          "ref": "mosquitto@2.0.17"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2022-48174",
+      "source": {
+        "name": "NVD / CISA KEV"
+      },
+      "ratings": [
+        {
+          "score": 9.8,
+          "method": "CVSSv31",
+          "severity": "critical"
+        }
+      ],
+      "description": "Stack overflow in ash awk expression evaluator.",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Priority=P4_ACCEPTED; ClinicalSeverity=SERIOUS; Exposure=INTERNAL_BUS; ResidualRisk=1.67; Justification=ash awk applet disabled in Yocto BusyBox defconfig; verified via unit test."
+      },
+      "affects": [
+        {
+          "ref": "busybox@1.36.1"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2023-7104",
+      "source": {
+        "name": "NVD / CISA KEV"
+      },
+      "ratings": [
+        {
+          "score": 7.3,
+          "method": "CVSSv31",
+          "severity": "high"
+        }
+      ],
+      "description": "Heap-buffer-overflow in FTS3 session extension.",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Priority=P4_ACCEPTED; ClinicalSeverity=SERIOUS; Exposure=INTERNAL_BUS; ResidualRisk=1.17; Justification=FTS3 extension is compiled out in production build flags."
+      },
+      "affects": [
+        {
+          "ref": "sqlite@3.43.1"
+        }
+      ]
+    }
+  ]
+}

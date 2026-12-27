@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medsbom-fda-gate"
+version = "1.0.0"
+description = "FDA Section 524B SBOM validator, IEC 62304 SOUP classifier, and ISO 14971 patient-safety vulnerability prioritization gate."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Arpit Sharma", email = "arpitarsh14@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+medsbom-gate = "medsbom_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
